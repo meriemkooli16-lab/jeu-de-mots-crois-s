@@ -1,0 +1,361 @@
+
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff7f9);
+    color: #8b5269;
+    min-height: 100vh;
+}
+
+/* =========================
+   2. HEADER
+========================= */
+
+.header {
+    text-align: center;
+    padding: 35px 15px 25px;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: #d779a6;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.header p {
+    color: #b77a94;
+    font-size: 15px;
+}
+
+.decoration {
+    font-size: 35px;
+}
+
+/* =========================
+   3. MAIN CONTAINER
+========================= */
+
+.container {
+    max-width: 1000px;
+    width: 92%;
+    margin: auto;
+    background: #fffafd;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(211, 130, 165, 0.15);
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    color: #d779a6;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    font-size: 14px;
+    color: #b77a94;
+}
+
+/* =========================
+   4. SCORE AND PROGRESS
+========================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #fff0f5;
+    padding: 18px;
+    text-align: center;
+    border-radius: 18px;
+    border: 1px solid #f8d4e3;
+}
+
+.stat-card span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.stat-card h2 {
+    margin-top: 8px;
+    color: #d779a6;
+    font-size: 27px;
+}
+
+/* =========================
+   5. PROGRESS BAR
+========================= */
+
+.progress-container {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #f9dce8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #efa9c8, #d779a6);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* =========================
+   6. GAME LAYOUT
+========================= */
+
+.game-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.grid-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #d779a6;
+}
+
+/* =========================
+   7. CROSSWORD GRID
+========================= */
+
+#crossword-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 48px);
+    grid-template-rows: repeat(5, 48px);
+    gap: 4px;
+    justify-content: center;
+}
+
+.cell {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #efbfd3;
+    border-radius: 9px;
+    background: white;
+    text-align: center;
+    text-transform: uppercase;
+    color: #a94e78;
+    font-size: 20px;
+    font-weight: bold;
+    outline: none;
+}
+
+.cell:focus {
+    background: #ffe2ee;
+    border-color: #d779a6;
+    box-shadow: 0 0 0 3px rgba(215, 121, 166, 0.15);
+}
+
+.cell.correct {
+    background: #e4f5e9;
+    border-color: #7dbd91;
+    color: #39794e;
+}
+
+.cell.incorrect {
+    background: #ffe2e2;
+    border-color: #e78b8b;
+    color: #b94c4c;
+}
+
+.black-cell {
+    background: #e9b6cc;
+    border: none;
+    border-radius: 7px;
+}
+
+/* =========================
+   8. CLUES
+========================= */
+
+.clues {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.clue-box {
+    background: #fff0f5;
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #f8d4e3;
+}
+
+.clue-box h3 {
+    color: #c66c96;
+    margin-bottom: 15px;
+}
+
+.clue {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: white;
+    color: #8b5269;
+    border: 1px solid #f3d0df;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.clue:hover,
+.clue.active {
+    background: #f9dce8;
+    border-color: #d779a6;
+}
+
+.clue.solved {
+    background: #e4f5e9;
+    border-color: #7dbd91;
+    text-decoration: line-through;
+}
+
+/* =========================
+   9. BUTTONS
+========================= */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button {
+    font-family: inherit;
+}
+
+.buttons button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 25px;
+    background: #e9a8c5;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background: #d779a6;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(215, 121, 166, 0.25);
+}
+
+#reset-btn {
+    background: #b77a94;
+}
+
+/* =========================
+   10. MESSAGE
+========================= */
+
+#message {
+    text-align: center;
+    margin-top: 22px;
+    font-weight: bold;
+    min-height: 25px;
+    color: #c66c96;
+}
+
+/* =========================
+   11. FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #bd819c;
+    font-size: 13px;
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        padding: 20px 12px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .game-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 12px 5px;
+    }
+
+    .stat-card span {
+        font-size: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+    }
+
+    #crossword-grid {
+        grid-template-columns: repeat(5, min(48px, 16vw));
+        grid-template-rows: repeat(5, min(48px, 16vw));
+        gap: 3px;
+    }
+
+    .cell,
+    .black-cell {
+        width: min(48px, 16vw);
+        height: min(48px, 16vw);
+    }
+
+    .cell {
+        font-size: 17px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+}

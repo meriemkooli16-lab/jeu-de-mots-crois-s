@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pinky Words ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="decoration">🎀</div>
+
+        <h1>♡ Pinky Words ♡</h1>
+
+        <p>A cute little crossword adventure</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Let's Play! 🌸</h2>
+            <p>Find the words and complete your puzzle!</p>
+        </section>
+
+        <!-- Score and Progress -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>⭐ Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>💕 Progress</span>
+                <h2 id="progress">0%</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>⏰ Time</span>
+                <h2 id="timer">00:00</h2>
+            </div>
+
+        </section>
+
+        <!-- Progress Bar -->
+        <section class="progress-container">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+        </section>
+
+        <!-- Game -->
+        <section class="game-container">
+
+            <div class="grid-section">
+
+                <h2>🌷 Crossword Grid</h2>
+
+                <div id="crossword-grid"></div>
+
+            </div>
+
+            <!-- Clues -->
+            <div class="clues">
+
+                <div class="clue-box">
+
+                    <h3>→ Horizontal</h3>
+
+                    <div id="horizontal-clues"></div>
+
+                </div>
+
+                <div class="clue-box">
+
+                    <h3>↓ Vertical</h3>
+
+                    <div id="vertical-clues"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Buttons -->
+        <section class="buttons">
+
+            <button id="check-btn">
+                Check Answers 💗
+            </button>
+
+            <button id="hint-btn">
+                Get a Hint ✨
+            </button>
+
+            <button id="reset-btn">
+                Reset Game ↻
+            </button>
+
+        </section>
+
+        <!-- Message -->
+        <div id="message" role="status" aria-live="polite"></div>
+
+    </main>
+
+    <footer>
+        <p>Made with ♡ and a little bit of magic 🎀</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
