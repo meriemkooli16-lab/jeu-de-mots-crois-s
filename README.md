@@ -65,6 +65,11 @@ During this project, I practiced and explored:
 | Checking user answers | Compared entered letters with correct answers. |
 | Managing user interactions | Used JavaScript event listeners. |
 | Making the game responsive | Used CSS media queries. |
+###  : Amélioration du design et de l'interface
+Amélioration des couleurs roses, de la mise en page et de l'apparence générale du jeu pour offrir une interface plus agréable et moderne.
+
+### : Amélioration des fonctionnalités et correction des erreurs
+Optimisation du fonctionnement du jeu, amélioration des interactions et correction des erreurs pour une meilleure expérience utilisateur.
 
 ## 👩‍💻 Author
 **Name:** meriemkooli
