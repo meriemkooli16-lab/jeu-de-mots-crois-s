@@ -67,7 +67,7 @@ During this project, I practiced and explored:
 | Making the game responsive | Used CSS media queries. |
 
 ## 👩‍💻 Author
-**Name:** Your Name  
+**Name:** meriemkooli
 **Project:** Pinky Words  
 **Course:** Front-End Development
 
